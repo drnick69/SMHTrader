@@ -1,15 +1,15 @@
 {
   "smh": {
     "regime": "HOLD",
-    "date": "2026-11-27",
-    "price": 440.06,
+    "date": "2026-11-30",
+    "price": 449.22,
     "target": 100
   },
   "soxl": {
     "state": "CASH",
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "cooldown": 0,
     "entry_price": 142.52
   },
-  "updated": "2026-11-28T03:44:48.411672"
+  "updated": "2026-12-01T10:25:49.267362"
 }
